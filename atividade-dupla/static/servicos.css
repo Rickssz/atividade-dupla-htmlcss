@@ -176,8 +176,8 @@ h1 {
     transform: rotate(18deg);
 }
 
-/* LISTA DE PARCEIROS */
-.parceiros {
+/* LISTA DE SERVICOS */
+.servicos {
     padding: 90px 24px;
     background: var(--creme);
 }
@@ -224,32 +224,23 @@ h1 {
     font-size: 30px;
 }
 
-.tag-parceiro {
-    display: inline-block;
-    margin-bottom: 12px;
-    padding: 4px 12px;
-    border-radius: 20px;
-    background: #dce9dc;
-    color: var(--verde);
-    font-size: 12px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-}
-
 .card h3 {
     margin-bottom: 10px;
     font-size: 21px;
 }
 
 .card p {
-    margin: 0;
+    margin-bottom: 18px;
     color: var(--cinza);
     line-height: 1.6;
 }
 
-/* SEÇÃO SEJA UM PARCEIRO */
-.seja-parceiro {
+.card strong {
+    color: var(--laranja);
+}
+
+/* SECAO DE AGENDAMENTO */
+.agendamento {
     max-width: 1180px;
     margin: 0 auto;
     padding: 100px 24px;
@@ -259,7 +250,7 @@ h1 {
     gap: 80px;
 }
 
-.seja-parceiro__imagem {
+.agendamento__imagem {
     min-height: 360px;
     display: flex;
     align-items: flex-end;
@@ -270,18 +261,18 @@ h1 {
     overflow: hidden;
 }
 
-.seja-parceiro__imagem span {
+.agendamento__imagem span {
     font-size: 140px;
     line-height: 1;
 }
 
-.seja-parceiro__texto h2 {
+.agendamento__texto h2 {
     margin-bottom: 20px;
     font-size: clamp(32px, 4vw, 44px);
     line-height: 1.15;
 }
 
-.seja-parceiro__texto p {
+.agendamento__texto p {
     margin-bottom: 28px;
     color: var(--cinza);
     font-size: 17px;
@@ -349,14 +340,14 @@ footer p {
         max-width: 520px;
     }
 
-    .seja-parceiro {
+    .agendamento {
         grid-template-columns: 1fr;
         gap: 40px;
         padding-top: 70px;
         padding-bottom: 70px;
     }
 
-    .seja-parceiro__imagem {
+    .agendamento__imagem {
         max-width: 520px;
         width: 100%;
         justify-self: center;
@@ -377,11 +368,11 @@ footer p {
         font-size: 130px;
     }
 
-    .seja-parceiro__imagem {
+    .agendamento__imagem {
         min-height: 280px;
     }
 
-    .seja-parceiro__imagem span {
+    .agendamento__imagem span {
         font-size: 105px;
     }
 
