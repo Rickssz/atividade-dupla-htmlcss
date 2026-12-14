@@ -1,11 +1,101 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Patas &amp; Cia - Tudo o que o seu melhor amigo precisa: banho, tosa, produtos e carinho.">
+    <title>Início | Patas &amp; Cia</title>
+    <link rel="stylesheet" href="../static/home.css">
 </head>
 <body>
-    
+    <header class="topo">
+        <nav class="menu" aria-label="Menu principal">
+            <a class="marca" href="index.html" aria-label="Patas e Cia - pagina inicial">
+                <span class="marca__icone" aria-hidden="true">🐾</span>
+                <span>Patas &amp; Cia</span>
+            </a>
+
+            <ul class="menu__links">
+                <li><a class="ativo" href="index.html" aria-current="page">Início</a></li>
+                <li><a href="servico.html">Serviços</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="parceiros.html">Parceiros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO PRINCIPAL -->
+        <section class="hero">
+            <div class="hero__conteudo">
+                <span class="eyebrow">Bem-vindo à Patas &amp; Cia</span>
+                <h1>Cuidado, carinho e diversão para o seu melhor amigo.</h1>
+                <p>
+                    Da ração favorita ao banho relaxante, reunimos tudo o que cães e gatos
+                    precisam para viverem felizes, saudáveis e cheios de energia.
+                </p>
+                <div class="hero__botoes">
+                    <a class="botao" href="servico.html">Agendar serviço</a>
+                    <a class="botao botao--secundario" href="sobre.html">Conhecer a loja</a>
+                </div>
+            </div>
+
+            <div class="hero__arte">
+                <span class="hero__patinha" aria-hidden="true">🐾</span>
+                <div class="hero__circulo">
+                    <!-- Pode manter a sua logo aqui ou usar o ícone -->
+                    <img src="../static/img/patas.png" alt="Logo Patas &amp; Cia">
+                </div>
+            </div>
+        </section>
+
+        <!-- DESTAQUES DE SERVIÇOS E PRODUTOS -->
+        <section class="destaques" aria-labelledby="titulo-destaques">
+            <div class="cabecalho-secao">
+                <span class="eyebrow">O que oferecemos</span>
+                <h2 id="titulo-destaques">Tudo em um só lugar</h2>
+            </div>
+
+            <div class="cards">
+                <article class="card">
+                    <span class="card__icone" aria-hidden="true">🛁</span>
+                    <h3>Banho &amp; Tosa</h3>
+                    <p>Produtos hipoalergênicos, água morninha e profissionais carinhosos para deixar seu pet limpinho.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card__icone" aria-hidden="true">🩺</span>
+                    <h3>Saúde &amp; Vacinas</h3>
+                    <p>Acompanhamento preventivo e orientação veterinária para garantir uma vida longa ao seu bichinho.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card__icone" aria-hidden="true">🦴</span>
+                    <h3>Rações &amp; Acessórios</h3>
+                    <p>Seleção completa de alimentos nutritivos, brinquedos interativos e caminhas confortáveis.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CHAMADA PARA AÇÃO (BANNER INFERIOR) -->
+        <section class="cta-banner" aria-labelledby="titulo-cta">
+            <div class="cta-banner__box">
+                <div>
+                    <span class="eyebrow">Atendimento com hora marcada</span>
+                    <h2 id="titulo-cta">Pronto para mimar o seu pet hoje?</h2>
+                    <p>Escolha o melhor horário para banho, tosa ou consulta sem filas e sem estresse.</p>
+                </div>
+                <a class="botao" href="servico.html">Ver horários disponíveis</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="marca marca--rodape" href="index.html">
+            <span class="marca__icone" aria-hidden="true">🐾</span>
+            <span>Patas &amp; Cia</span>
+        </a>
+        <p>Amor, cuidado e felicidade para seu melhor amigo.</p>
+    </footer>
 </body>
 </html>
