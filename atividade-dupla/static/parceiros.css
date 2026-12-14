@@ -1,0 +1,350 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+    --laranja: #ff7a45;
+    --laranja-escuro: #e85f2a;
+    --creme: #fff8ef;
+    --verde: #527a63;
+    --texto: #30352f;
+    --cinza: #6d716a;
+    --branco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Nunito", Arial, sans-serif;
+    color: var(--texto);
+    background: var(--branco);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.topo {
+    background: var(--branco);
+    border-bottom: 1px solid #f1ede7;
+}
+
+.menu {
+    max-width: 1180px;
+    height: 84px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--laranja);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.marca__icone {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--creme);
+    font-size: 21px;
+}
+
+.menu__links {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu__links a {
+    color: var(--cinza);
+    font-weight: 700;
+}
+
+.menu__links a:hover,
+.menu__links a.ativo {
+    color: var(--laranja);
+}
+
+.hero {
+    min-height: 360px;
+    display: grid;
+    place-items: center;
+    padding: 70px 24px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255, 255, 255, 0.7) 0 55px, transparent 56px),
+        radial-gradient(circle at 12% 80%, rgba(255, 255, 255, 0.55) 0 75px, transparent 76px),
+        linear-gradient(135deg, #fffaf3 0%, #fff0dc 100%);
+    text-align: center;
+}
+
+.hero div {
+    max-width: 760px;
+}
+
+.eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--laranja);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 18px;
+    font-size: clamp(42px, 6vw, 62px);
+    line-height: 1.08;
+}
+
+.hero p {
+    max-width: 620px;
+    margin: 0 auto;
+    color: var(--cinza);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.parceiros {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 90px 24px;
+}
+
+.cabecalho {
+    margin-bottom: 42px;
+    text-align: center;
+}
+
+.cabecalho h2,
+.chamada h2 {
+    margin-bottom: 12px;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.15;
+}
+
+.cabecalho p,
+.chamada p {
+    color: var(--cinza);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.card {
+    min-height: 310px;
+    padding: 34px 26px 28px;
+    border: 1px solid #f0eadf;
+    border-radius: 20px;
+    background: var(--branco);
+    text-align: center;
+    box-shadow: 0 12px 36px rgba(89, 73, 54, 0.07);
+    transition: 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #ffd4c1;
+    box-shadow: 0 18px 40px rgba(89, 73, 54, 0.12);
+}
+
+.card__icone {
+    width: 78px;
+    height: 78px;
+    margin: 0 auto 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--creme);
+    font-size: 36px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card p {
+    min-height: 82px;
+    margin-bottom: 16px;
+    color: var(--cinza);
+    line-height: 1.55;
+}
+
+.categoria {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #edf4ef;
+    color: var(--verde);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.chamada {
+    max-width: 1132px;
+    min-height: 230px;
+    margin: 10px auto 90px;
+    padding: 45px 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    border-radius: 24px;
+    background: #dce9dc;
+}
+
+.chamada div {
+    max-width: 620px;
+}
+
+.chamada h2 {
+    margin-bottom: 8px;
+}
+
+.chamada p {
+    margin-bottom: 0;
+}
+
+.botao {
+    flex: 0 0 auto;
+    display: inline-block;
+    padding: 15px 24px;
+    border-radius: 28px;
+    background: var(--laranja);
+    color: var(--branco);
+    font-weight: 800;
+    box-shadow: 0 10px 24px rgba(232, 95, 42, 0.22);
+    transition: 0.2s ease;
+}
+
+.botao:hover {
+    background: var(--laranja-escuro);
+    transform: translateY(-2px);
+}
+
+footer {
+    min-height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px max(24px, calc((100% - 1132px) / 2));
+    background: #35483d;
+    color: var(--branco);
+}
+
+.marca--rodape {
+    color: var(--branco);
+}
+
+.marca--rodape .marca__icone {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+footer p {
+    margin: 0;
+    color: #dce7df;
+}
+
+@media (max-width: 980px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .chamada {
+        margin-left: 24px;
+        margin-right: 24px;
+    }
+}
+
+@media (max-width: 720px) {
+    .menu {
+        height: auto;
+        min-height: 76px;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .menu__links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        overflow-x: auto;
+    }
+
+    .hero {
+        min-height: 320px;
+    }
+
+    .chamada {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 38px 30px;
+    }
+}
+
+@media (max-width: 560px) {
+    .menu__links {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .parceiros {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card p {
+        min-height: 0;
+    }
+
+    footer {
+        flex-direction: column;
+        justify-content: center;
+        gap: 14px;
+        text-align: center;
+    }
+}
